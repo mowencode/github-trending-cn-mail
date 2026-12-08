@@ -1,61 +1,61 @@
-# GitHub 热门项目日报｜2026-12-07
+# GitHub 热门项目日报｜2026-12-08
 
-> 数据更新时间：2026-12-07 07:49 UTC。近期新增 Star 来自 GitHub Trending；快照增量是与上次采集的总 Star 差值。
+> 数据更新时间：2026-12-08 10:47 UTC。近期新增 Star 来自 GitHub Trending；快照增量是与上次采集的总 Star 差值。
 
 ## 最近一周热门 Top 10
 
-### 1. [anthropics/formal-math](https://github.com/anthropics/formal-math)
-- 语言：Lean｜总 Star：2,164｜本周新增：949｜较上次 +112
-- 项目简介：仓库未提供简介
-
-### 2. [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
-- 语言：未注明｜总 Star：136,162｜本周新增：5,939｜较上次 +1018
+### 1. [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
+- 语言：未注明｜总 Star：137,146｜本周新增：6,680｜较上次 +984
 - 项目简介：A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
 
+### 2. [anthropics/formal-math](https://github.com/anthropics/formal-math)
+- 语言：Lean｜总 Star：2,270｜本周新增：1,039｜较上次 +106
+- 项目简介：仓库未提供简介
+
 ### 3. [p-e-w/heretic](https://github.com/p-e-w/heretic)
-- 语言：Python｜总 Star：46,136｜本周新增：2,057｜较上次 +373
+- 语言：Python｜总 Star：46,341｜本周新增：2,245｜较上次 +205
 - 项目简介：Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
 
-### 4. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
-- 语言：Python｜总 Star：81,601｜本周新增：4,233｜较上次 +443
-- 项目简介：The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+### 4. [jesdga95/basalt](https://github.com/jesdga95/basalt)
+- 语言：C++｜总 Star：4,331｜本周新增：1,296｜较上次 +709
+- 项目简介：Local inference engine optimized for NVIDIA Blackwell
 
-### 5. [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
-- 语言：Python｜总 Star：22,813｜本周新增：4,162｜较上次 +382
-- 项目简介：AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
-
-### 6. [stablyai/orca](https://github.com/stablyai/orca)
-- 语言：TypeScript｜总 Star：161,435｜本周新增：15,240｜较上次 +2649
+### 5. [stablyai/orca](https://github.com/stablyai/orca)
+- 语言：TypeScript｜总 Star：165,137｜本周新增：15,894｜较上次 +3702
 - 项目简介：Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
-### 7. [thesysdev/openui](https://github.com/thesysdev/openui)
-- 语言：TypeScript｜总 Star：19,727｜本周新增：3,232｜较上次 +1235
-- 项目简介：The Open Standard for Generative UI
+### 6. [andrewyng/openworker](https://github.com/andrewyng/openworker)
+- 语言：Python｜总 Star：21,988｜本周新增：2,146｜较上次 +355
+- 项目简介：仓库未提供简介
 
-### 8. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
-- 语言：Python｜总 Star：36,041｜本周新增：7,983｜首次记录
-- 项目简介：A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+### 7. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
+- 语言：Rust｜总 Star：12,334｜本周新增：2,079｜首次记录
+- 项目简介：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
 
-### 9. [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)
-- 语言：C++｜总 Star：12,193｜本周新增：2,822｜首次记录
-- 项目简介：A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
+### 8. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)
+- 语言：C++｜总 Star：92,181｜本周新增：1,243｜较上次 +309
+- 项目简介：Bitcoin Core integration/staging tree
 
-### 10. [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
-- 语言：HTML｜总 Star：80,064｜本周新增：4,658｜较上次 +401
-- 项目简介：Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+### 9. [jundot/omlx](https://github.com/jundot/omlx)
+- 语言：Python｜总 Star：25,100｜本周新增：867｜较上次 +251
+- 项目简介：LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+
+### 10. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
+- 语言：Python｜总 Star：82,166｜本周新增：3,959｜较上次 +565
+- 项目简介：The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 
 ## 今日热门 Top 10
 
-1. [Niko1221/Strata](https://github.com/Niko1221/Strata) — C++，今日新增 1,170 Star
-2. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) — C++，今日新增 276 Star
-3. [andrewyng/openworker](https://github.com/andrewyng/openworker) — Python，今日新增 427 Star
-4. [jundot/omlx](https://github.com/jundot/omlx) — Python，今日新增 306 Star
-5. [jesdga95/basalt](https://github.com/jesdga95/basalt) — C++，今日新增 304 Star
-6. [Infisical/infisical](https://github.com/Infisical/infisical) — TypeScript，今日新增 702 Star
-7. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — TypeScript，今日新增 405 Star
-8. [RinDig/icm-architect](https://github.com/RinDig/icm-architect) — Python，今日新增 2,723 Star
-9. [unslothai/unsloth](https://github.com/unslothai/unsloth) — Python，今日新增 476 Star
-10. [thesysdev/openui](https://github.com/thesysdev/openui) — TypeScript，今日新增 1,056 Star
+1. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — TypeScript，今日新增 432 Star
+2. [helm/helm](https://github.com/helm/helm) — Go，今日新增 17 Star
+3. [RinDig/icm-architect](https://github.com/RinDig/icm-architect) — Python，今日新增 1,293 Star
+4. [ruvnet/ruflo](https://github.com/ruvnet/ruflo) — TypeScript，今日新增 135 Star
+5. [prettier/prettier](https://github.com/prettier/prettier) — JavaScript，今日新增 17 Star
+6. [fluxcd/flux2](https://github.com/fluxcd/flux2) — Go，今日新增 5 Star
+7. [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) — Python，今日新增 219 Star
+8. [thesysdev/openui](https://github.com/thesysdev/openui) — TypeScript，今日新增 1,306 Star
+9. [elastic/elasticsearch](https://github.com/elastic/elasticsearch) — Java，今日新增 40 Star
+10. [nodejs/node](https://github.com/nodejs/node) — JavaScript，今日新增 79 Star
 
 ## 口径说明
 
